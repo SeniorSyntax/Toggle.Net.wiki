@@ -7,7 +7,8 @@ Create a text file with your toggles
 
 Startup code
 
-    IFeatureProviderFactory featureProviderFactory = new FileProviderFactory(new FileReader(_pathToToggle), new DefaultSpecificationMapper())
+    IFeatureProviderFactory featureProviderFactory = new FileProviderFactory(
+         new FileReader(_pathToToggle), new DefaultSpecificationMapper())
     //Keep a reference to this instance
     IToggleChecker toggleChecker = new ToggleConfiguration(featureProviderFactory.Create());
     
