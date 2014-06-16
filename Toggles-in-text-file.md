@@ -1,14 +1,17 @@
 Create a text file with your toggles
 
-    # some flags
+
+    # examples of simple true/false toggles
     MySuperFeature = true
     NotYetReleasedFeature = false
 
 Startup code
 
+    IFeatureProviderFactory featureProviderFactory = new FileProviderFactory(new FileReader(_pathToToggle), new DefaultSpecificationMapper())
     //Keep a reference to this instance
-    IToggleChecker toggleChecker = new ToggleChecker(new FileProvider(new FileReader(pathToMyFile)));
-    //later in your  
+    IToggleChecker toggleChecker = new ToggleConfiguration(featureProviderFactory.Create());
+    
+    //later in your code
     if(toggleChecker.IsEnabled("MySuperFeature"))
        doMyStuff();
 
