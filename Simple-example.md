@@ -7,10 +7,10 @@ Create a text file with your toggles
 
 Startup code
 
-    IFeatureProviderFactory featureProviderFactory = new FileProviderFactory(
+    IFeatureProviderFactory featureProviderFactory = new FileParser(
          new FileReader(_pathToToggle), new DefaultSpecificationMapper())
     //Keep a reference to this instance
-    IToggleChecker toggleChecker = new ToggleConfiguration(featureProviderFactory.Create());
+    IToggleChecker toggleChecker = new ToggleConfiguration(featureProviderFactory).Create();
     
     //later in your code
     if(toggleChecker.IsEnabled("MySuperFeature"))
