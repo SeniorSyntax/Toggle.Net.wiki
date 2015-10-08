@@ -10,7 +10,8 @@ Startup code
     IFeatureProviderFactory featureProviderFactory = new FileParser(
          new FileReader(_pathToToggle), new DefaultSpecificationMapper())
     //Keep a reference to this instance
-    IToggleChecker toggleChecker = new ToggleConfiguration(featureProviderFactory).Create();
+    IToggleChecker toggleChecker = 
+         new ToggleConfiguration(featureProviderFactory).Create();
     
     //later in your code
     if(toggleChecker.IsEnabled("MySuperFeature"))
