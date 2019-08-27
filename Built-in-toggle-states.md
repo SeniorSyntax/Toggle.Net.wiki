@@ -27,3 +27,6 @@ mytoggle.user.ids = 23, 44, 113
 ```
 Note! Needs an `IUserProvider` to be properly set.
 See example [here](https://github.com/Teleopti/Toggle.Net/blob/master/code/Toggle.Net.Tests/TextFile/UserTest.cs).
+
+### Build your own specification
+Implement `IToggleSpecification` and use this from your toggle file.
