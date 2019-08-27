@@ -1,5 +1,5 @@
-Create a text file with your toggles
-
+Create a text file with your toggles  
+(see more examples [here](https://github.com/Teleopti/Toggle.Net/wiki/Built-in-toggle-states))
 
     # examples of simple true/false toggles
     MySuperFeature = true
